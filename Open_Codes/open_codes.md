@@ -63,7 +63,7 @@ Weill, S., Altissimo, M., Cassiani, G., Deiana, R., Marani, M., Putti, M. (2013)
 ### How to cite
 
 ```{warning}
-Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@unipd.it)
+Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@ica.csic.es)
 ```
 
 
@@ -106,7 +106,7 @@ Project logo
 ```
 
 ```{warning}
-Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@unipd.it)
+Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@ica.csic.es)
 ```
 
 
@@ -193,7 +193,7 @@ Install using setup.py:
 
 
 ```{warning}
-Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@unipd.it)
+Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@ica.csic.es)
 ```
 
 
@@ -219,7 +219,7 @@ Install using setup.py:
 
 
 ```{warning}
-Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@unipd.it)
+Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@ica.csic.es)
 ```
 
 

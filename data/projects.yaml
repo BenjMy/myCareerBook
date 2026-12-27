@@ -54,6 +54,7 @@
   role: Researcher
   title: 'Earth Observation for African food systems: crop production and irrigation'
   funder: European Space Agency
+  url: https://eo4society.esa.int/projects/eo-maji/
   tags: [remote-sensing, evapotranspiration]
   priority: 2
 
@@ -64,6 +65,7 @@
   role: Researcher
   title: Earth Observation tools for water use efficiency in Mediterranean grasslands and cereal crops
   funder: Agencia Estatal de Investigación
+  url: https://eo4wue.csic.es/
   tags: [remote-sensing, evapotranspiration]
   priority: 3
 
@@ -74,6 +76,7 @@
   role: Researcher
   title: 'Water isotopes in the critical zone: from groundwater recharge to plant transpiration'
   funder: COST Action
+  url: https://watson-cost.eu/
   tags: [hydrology]
   priority: 2
 
@@ -84,6 +87,7 @@
   role: Researcher
   title: Soil compaction risk assessment system
   funder: ICT-AGRI-FOOD
+  url: https://ictagrifood.eu/node/44657
   tags: [geophysics, soil]
   priority: 2
 
@@ -103,6 +107,7 @@
   role: PI
   title: Geophysical Roots Observations for Water savING
   funder: H2020 Marie Skłodowska-Curie Actions
+  url: https://cordis.europa.eu/project/id/842922
   tags: [geophysics, roots, vineyard, modelling]
   priority: 5
 
@@ -123,5 +128,6 @@
   role: Co-PI (second phase)
   title: 'Water Saving in Agriculture: technologies for limited water resources in the Mediterranean'
   funder: ERANETMED
+  url: https://www.era-learn.eu/network-information/networks/eranetmed/eranetmed-joint-call-on-renewable-energies-water/water-saving-in-agriculture-technological-developments-for-the-sustainable-management-of-limited-water-resources-in-the-mediterranean-area
   tags: [geophysics, hydrology]
   priority: 3

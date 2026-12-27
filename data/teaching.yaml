@@ -5,6 +5,7 @@
   year: 2025
   title: 'Lecturer: remote sensing and geophysical methods for vineyard irrigation'
   place: Universidad de Salamanca, Spain
+  summary: 'Aplicación de la teledetección en la monitorización de viñedos: analysis of irrigation optimisation studies, with emphasis on geophysical methods.'
   priority: 4
 
 - id: unipd-lectures
@@ -35,6 +36,7 @@
   end: '2019'
   title: Mentoring of MSc student M. Censini (borehole electrodes for micro-ERT) and two BSc students
   place: University of Padua, Italy
+  summary: MSc dissertation on new borehole electrodes for micro-ERT; BSc work on data processing and visualisation (GIS, 3D, statistics).
   priority: 3
 
 - id: irstea-interns
@@ -42,4 +44,5 @@
   year: 2013
   title: Mentoring of three interns
   place: IRSTEA, Aix-en-Provence, France
+  summary: Environmental sciences training programme (BTS and first-year degree), including one dissertation.
   priority: 1

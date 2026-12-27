@@ -1,10 +1,10 @@
 # Current position
 
 
-_Last edited, November 8th, 2023_
+```{include} generated/current_position.md
+```
 
-
-I am a post-doctoral researcher at the Institute of Agricultural Science **[ICA-CSIC](https://www.ica.csic.es/)** , within the [tec4agro](https://tec4agro.csic.es/en/home-tec4agro/) "Tecnologías geoespaciales y de precisión para una agricultura sostenible" group, where my research focuses on the coupling between belowground and remote sensing observations in order to improve irrigation practices in semi-arid regions.
+I am a Ramón y Cajal researcher at the Institute of Agricultural Sciences **[ICA-CSIC](https://www.ica.csic.es/)**, within the [tec4agro](https://tec4agro.csic.es/en/home-tec4agro/) "Tecnologías geoespaciales y de precisión para una agricultura sostenible" group. My research couples belowground and remote sensing observations to improve irrigation practices in semi-arid regions.
 
 
 

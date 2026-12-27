@@ -4,22 +4,29 @@
   year: 2025
   title: Ramón y Cajal fellowship, 2023 call
   place: Agencia Estatal de Investigación, Spain
+  summary: Tenure-track position at ICA-CSIC.
+  url: https://www.aei.gob.es/sites/default/files/convocatory_info/2024-11/RYC2023%20Resoluci%C3%B3n%20concesi%C3%B3n%20I_firmada.pdf
   priority: 5
 
 - id: wbi
   year: 2023
   title: Excellence grant IN WBI
   place: Wallonie-Bruxelles International, Belgium
+  summary: Monitoring, correlating and simulating the water status of a vineyard in Wallonia, hosted by UCLouvain.
   priority: 3
 
 - id: msca-if
   year: 2020
   title: Marie Skłodowska-Curie Individual Fellowship (GROWING, €251,002.56)
   place: European Commission, H2020
+  summary: 'GROWING: Geophysical Roots Observation for Water savING in arboriculture and viticulture.'
+  url: https://cordis.europa.eu/project/id/842922
   priority: 5
 
 - id: otmed
   year: 2012
   title: OT-Med Labex doctoral fellowship
   place: Laboratory of Excellence OT-Med, France
+  summary: Hosted by IRSTEA (now INRAE) and CEREGE.
+  url: https://www.otmed.fr/
   priority: 2
