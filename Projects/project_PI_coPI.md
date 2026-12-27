@@ -25,18 +25,20 @@ Use the right panel menu to navigate the projects
 (project-twistt)=
 ## TWISTT (🗓️ 2025-2028)
 
+**[TWISTT](https://twistt.org/)**: Bridging soil-plant-atmosphere dynamics with advanced Earth Observation to address water accounting in the Mediterranean
 
 - **PI**: Benjamin Mary/ Hector Nieto
 - **Goal**: TWISTT aims to develop an innovative multi-scale Earth Observation (EO) and modeling system to enhance water accounting in the Mediterranean. Leveraging data from the Copernicus EO program and Sentinel Missions, the project will produce multi-scale maps to estimate soil evaporation and plant transpiration.
-- **Consortium**: Instituto de Ciencias Agrarias (ES), Politecnico Milano – Department of Civil and Environmental Engineering (IT), Chouaib Doukkali University (MO), FPN-Mohammed Premier University (MO), National Institute of Agricultural Research of Tunisia (TU)
+- **Consortium**: Instituto de Ciencias Agrarias (ES), Politecnico Milano – Department of Civil and Environmental Engineering (IT), Chouaib Doukkali University (MO), FPN-Mohammed Premier University (MO), National Institute of Agricultural Research of Tunisia (TU), Xcalibur Smart Mapping
 
 
 (project-grwater)=
 ## GRWater (🗓️ 2025-2027)
 
-**GRWater**: Multiscale earth critical zone monitoring for post-fire forest ecosystem management
+**[GRWater](https://grwater.ica.csic.es/)**: Multiscale earth critical zone monitoring for post-fire forest ecosystem management
 
-- **PI**: Benjamin Mary/ Hector Nieto
+- **PI**: Hector Nieto
+- **Co-PI**: Benjamin Mary
 - **Goal**: To tackle the growing interest in understanding the fate of water in forest and post-fire management in the Spanish region.
 - **Consortium**: Instituto de Ciencias Agrarias (ICA-CSIC), Estacion Experimental de Zonas Aridas-CSIC (EEZA-CSIC), Universidad de Castilla-La Mancha (UCLM)
 
