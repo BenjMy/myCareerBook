@@ -1,0 +1,671 @@
+# Publications, one entry per paper. kind: article, preprint or conference.
+# priority: 5 = always show first when a CV has little room, 1 = first to drop.
+
+- id: carrera2026infiltration
+  kind: conference
+  year: 2026
+  authors:
+    - Carrera A.
+    - Peruzzo L.
+    - Mary B.
+    - Cassiani G.
+    - Morari F.
+  title: 'From Imaging to Modeling: 4D ERT Constrains Infiltration in Compacted Soils'
+  journal: NSG 2026, 3rd Conference on Hydrogeophysics
+  doi: 10.3997/2214-4609.202620095
+  tags: [geophysics, hydrology, soil, modelling]
+  priority: 2
+
+- id: ivan2026salinity
+  kind: article
+  year: 2026
+  authors:
+    - Iván V.
+    - Mary B.
+    - Peruzzo L.
+    - Schwartz N.
+    - Ghinassi M.
+    - Cassiani G.
+  title: 'Distinguishing water salinity, water saturation and clay content using spectral induced polarization: a tool for monitoring arid soil conditions'
+  journal: Geophysical Journal International
+  volume: '245'
+  issue: '1'
+  pages: ggag038
+  doi: 10.1093/gji/ggag038
+  tags: [geophysics, soil, hydrology]
+  priority: 4
+
+- id: mary2026legacies
+  kind: conference
+  year: 2026
+  authors:
+    - Mary B.
+    - Herrezuelo M.Á.
+    - Nieto H.
+  title: Exploring soil management legacies in agronomy through EM and ERT
+  journal: 'Advances in Agrogeophysics: Techniques and Applications in Agriculture'
+  doi: 10.62329/ghmc5632
+  tags: [geophysics, soil]
+  priority: 3
+
+- id: olalla2026sat4carbon
+  kind: conference
+  year: 2026
+  authors:
+    - Olalla A.
+    - Sierra S.
+    - Mary B.
+    - Nieto H.
+  title: 'Sat4Carbon: Integración de teledetección térmica y modelos mecanísticos para la cuantificación de flujos de carbono en ecosistemas silvopastorales'
+  journal: Congresos UEX, actas de congresos
+  doi: 10.17398/3101-7177.2.218
+  tags: [remote-sensing, evapotranspiration]
+  priority: 2
+
+- id: romano2026voc
+  kind: preprint
+  year: 2026
+  authors:
+    - Romano N.
+    - Palladino M.
+    - Sica B.
+    - Mary B.
+    - Chiavarini S.
+    - Rimauro J.
+    - Salluzzo A.
+    - Armiento G.
+    - Cassiani G.
+  title: An integrated monitoring approach to evaluating the incidental remediation of VOC-contaminated groundwater
+  journal: Research Square
+  doi: 10.21203/rs.3.rs-8956905/v1
+  tags: [contamination, hydrology]
+  priority: 2
+
+- id: burchardlevine2025grapevine
+  kind: article
+  year: 2025
+  authors:
+    - Burchard-Levine V.
+    - Borra-Serrano I.
+    - Peña J.M.
+    - Kustas W.P.
+    - Guerra J.G.
+    - Dorado J.
+    - Mesías-Ruiz G.
+    - Herrezuelo M.
+    - Mary B.
+    - McKee L.M.
+    - de Castro A.I.
+    - Sanchez-Élez S.
+    - Nieto H.
+  title: Evaluating the precise grapevine water stress detection using unmanned aerial vehicles and evapotranspiration-based metrics
+  journal: Irrigation Science
+  volume: '43'
+  issue: '1'
+  pages: 65–85
+  doi: 10.1007/s00271-024-00931-9
+  tags: [evapotranspiration, remote-sensing, vineyard]
+  priority: 4
+
+- id: fabbian2025embankments
+  kind: article
+  year: 2025
+  authors:
+    - Fabbian N.
+    - Cassiani G.
+    - Mary B.
+    - Schenato L.
+    - Brezzi L.
+    - Cola S.
+  title: Characterization of subsurface heterogeneities in river embankments using geophysical and fiber optic techniques coupled with saline injection testing
+  journal: Canadian Geotechnical Journal
+  volume: '62'
+  doi: 10.1139/cgj-2025-0198
+  tags: [geophysics, dikes, hydrology]
+  priority: 3
+
+- id: peruzzo2025orchard
+  kind: article
+  year: 2025
+  authors:
+    - Peruzzo L.
+    - Werban U.
+    - Pohle M.
+    - Pavoni M.
+    - Mary B.
+    - Cassiani G.
+    - Consoli S.
+    - Vanella D.
+  title: High-resolution frequency-domain electromagnetic mapping for the hydrological modeling of an orange orchard
+  journal: SOIL
+  volume: '11'
+  issue: '2'
+  pages: 811–831
+  doi: 10.5194/soil-11-811-2025
+  tags: [geophysics, hydrology, modelling, soil]
+  priority: 4
+
+- id: blanchy2024emi
+  kind: article
+  year: 2024
+  authors:
+    - Blanchy G.
+    - McLachlan P.
+    - Mary B.
+    - Censini M.
+    - Boaga J.
+    - Cassiani G.
+  title: Comparison of multi-coil and multi-frequency frequency domain electromagnetic induction instruments
+  journal: Frontiers in Soil Science
+  volume: '4'
+  pages: '1239497'
+  doi: 10.3389/fsoil.2024.1239497
+  tags: [geophysics, soil]
+  priority: 3
+
+- id: burchardlevine2024uav
+  kind: article
+  year: 2024
+  authors:
+    - Burchard-Levine V.
+    - Guerra J.G.
+    - Borra-Serrano I.
+    - Nieto H.
+    - Mesías-Ruiz G.
+    - Dorado J.
+    - de Castro A.I.
+    - Herrezuelo M.
+    - Mary B.
+    - Aguirre E.P.
+    - Peña J.M.
+  title: Evaluating the utility of combining high resolution thermal, multispectral and 3D imagery from unmanned aerial vehicles to monitor water stress in vineyards
+  journal: Precision Agriculture
+  volume: '25'
+  issue: '5'
+  pages: 2447–2476
+  doi: 10.1007/s11119-024-10179-0
+  tags: [evapotranspiration, remote-sensing, vineyard]
+  priority: 4
+
+- id: chou2024maize
+  kind: article
+  year: 2024
+  authors:
+    - Chou C.
+    - Peruzzo L.
+    - Falco N.
+    - Hao Z.
+    - Mary B.
+    - Wang J.
+    - Wu Y.
+  title: Improving evapotranspiration computation with electrical resistivity tomography in a maize field
+  journal: Vadose Zone Journal
+  volume: '23'
+  issue: '1'
+  pages: e20290
+  doi: 10.1002/vzj2.20290
+  tags: [geophysics, evapotranspiration, roots]
+  priority: 3
+
+- id: pavoni2024site
+  kind: article
+  year: 2024
+  authors:
+    - Pavoni M.
+    - Boaga J.
+    - Peruzzo L.
+    - Barone I.
+    - Mary B.
+    - Cassiani G.
+  title: 'Characterization of a Contaminated Site Using Hydro-Geophysical Methods: From Large-Scale ERT Surface Investigations to Detailed ERT and GPR Cross-Hole Monitoring'
+  journal: Water
+  volume: '16'
+  issue: '9'
+  pages: '1280'
+  doi: 10.3390/w16091280
+  tags: [geophysics, contamination]
+  priority: 2
+
+- id: peruzzo2024ecosystems
+  kind: article
+  year: 2024
+  authors:
+    - Peruzzo L.
+    - Chou C.
+    - Hubbard S.S.
+    - Brodie E.
+    - Uhlemann S.
+    - Dafflon B.
+    - Wielandt S.
+    - Mary B.
+    - Cassiani G.
+    - Morales A.
+    - Wu Y.
+  title: 'Outdoor mesoscale fabricated ecosystems: Rationale, design, and application to evapotranspiration'
+  journal: Science of the Total Environment
+  volume: '957'
+  pages: '177565'
+  doi: 10.1016/j.scitotenv.2024.177565
+  tags: [evapotranspiration, hydrology]
+  priority: 3
+
+- id: peruzzo2024soils
+  kind: conference
+  year: 2024
+  authors:
+    - Peruzzo L.
+    - Carrera A.
+    - Mary B.
+    - Cassiani G.
+    - Morari F.
+  title: 'ERT and EMI Characterization of the Spatiotemporal Variability of Agricultural and Forest Soils: Some Common Methodological Issues'
+  journal: IEEE MetroAgriFor 2024
+  pages: 259–264
+  doi: 10.1109/metroagrifor63043.2024.10948814
+  tags: [geophysics, soil, forest]
+  priority: 1
+
+- id: gu2023polarization
+  kind: preprint
+  year: 2023
+  authors:
+    - Gu H.
+    - Cseresnyés I.
+    - Butnor J.R.
+    - Li B.
+    - Mary B.
+    - Sun H.
+    - Zhang X.
+    - Yang L.
+    - Liu X.
+  title: High frequency soil polarization can phenotype crop roots noninvasively
+  journal: bioRxiv
+  doi: 10.1101/2023.01.12.523853
+  tags: [geophysics, roots]
+  priority: 2
+
+- id: loiseau2023forest
+  kind: article
+  year: 2023
+  authors:
+    - Loiseau B.
+    - Carrière S.D.
+    - Jougnot D.
+    - Singha K.
+    - Mary B.
+    - Delpierre N.
+    - Guérin R.
+    - Martin-StPaul N.K.
+  title: The geophysical toolbox applied to forest ecosystems – A review
+  journal: Science of the Total Environment
+  volume: '899'
+  pages: '165503'
+  doi: 10.1016/j.scitotenv.2023.165503
+  tags: [geophysics, forest, hydrology]
+  priority: 5
+
+- id: mary2023landfill
+  kind: article
+  year: 2023
+  authors:
+    - Mary B.
+    - Sottani A.
+    - Boaga J.
+    - Camerin I.
+    - Deiana R.
+    - Cassiani G.
+  title: 'Non-invasive investigations of closed landfills: An example in a karstic area'
+  journal: Science of the Total Environment
+  volume: '905'
+  pages: '167083'
+  doi: 10.1016/j.scitotenv.2023.167083
+  tags: [geophysics, contamination]
+  priority: 3
+
+- id: mary2023rhizotron
+  kind: article
+  year: 2023
+  authors:
+    - Mary B.
+    - Iván V.
+    - Meggio F.
+    - Peruzzo L.
+    - Blanchy G.
+    - Chou C.
+    - Ruperti B.
+    - Wu Y.
+    - Cassiani G.
+  title: 'Imaging of the electrical activity in the root zone under limited-water-availability stress: A laboratory study for Vitis vinifera'
+  journal: Biogeosciences
+  volume: '20'
+  issue: '22'
+  pages: 4625–4650
+  doi: 10.5194/bg-20-4625-2023
+  tags: [geophysics, roots, vineyard]
+  priority: 5
+
+- id: carrera2022farming
+  kind: article
+  year: 2022
+  authors:
+    - Carrera A.
+    - Longo M.
+    - Piccoli I.
+    - Mary B.
+    - Cassiani G.
+    - Morari F.
+  title: Electro-Magnetic Geophysical Dynamics under Conservation and Conventional Farming
+  journal: Remote Sensing
+  volume: '14'
+  issue: '24'
+  pages: '6243'
+  doi: 10.3390/rs14246243
+  tags: [geophysics, soil]
+  priority: 3
+
+- id: dimech2022timelapse
+  kind: article
+  year: 2022
+  authors:
+    - Dimech A.
+    - Cheng L.
+    - Chouteau M.
+    - Chambers J.
+    - Uhlemann S.
+    - Wilkinson P.
+    - Meldrum P.
+    - Mary B.
+    - Fabien-Ouellet G.
+    - Isabelle A.
+  title: 'A Review on Applications of Time-Lapse Electrical Resistivity Tomography Over the Last 30 Years : Perspectives for Mining Waste Monitoring'
+  journal: Surveys in Geophysics
+  volume: '43'
+  issue: '6'
+  pages: 1699–1759
+  doi: 10.1007/s10712-022-09731-2
+  tags: [geophysics, contamination]
+  priority: 4
+
+- id: mary2022leakage
+  kind: article
+  year: 2022
+  authors:
+    - Mary B.
+    - Peruzzo L.
+    - Wu Y.
+    - Cassiani G.
+  title: Advanced Potential Field Analysis Applied to Mise-à-la-Masse Surveys for Leakage Detection
+  journal: 'Journal of Geophysical Research: Solid Earth'
+  volume: '127'
+  issue: '11'
+  pages: e2022JB024747
+  doi: 10.1029/2022jb024747
+  tags: [geophysics, contamination, open-science]
+  priority: 4
+
+- id: cassiani2021imaging
+  kind: conference
+  year: 2021
+  authors:
+    - Cassiani G.
+    - Mary B.
+    - Boaga J.
+    - Barone I.
+    - Ivan V.
+  title: 'Geophysical imaging of the root zone: methods, implications and outlook'
+  journal: NSG2021, 27th European Meeting of Environmental and Engineering Geophysics
+  doi: 10.3997/2214-4609.202120198
+  tags: [geophysics, roots]
+  priority: 1
+
+- id: garre2021agrogeophysics
+  kind: article
+  year: 2021
+  authors:
+    - Garré S.
+    - Hyndman D.
+    - Mary B.
+    - Werban U.
+  title: 'Geophysics conquering new territories: The rise of “agrogeophysics”'
+  journal: Vadose Zone Journal
+  volume: '20'
+  issue: '4'
+  pages: e20115
+  doi: 10.1002/vzj2.20115
+  tags: [geophysics, open-science]
+  priority: 4
+
+- id: mary2021fair
+  kind: conference
+  year: 2021
+  authors:
+    - Mary B.
+    - Ivan V.
+    - Blanchy G.
+    - Weigand M.
+    - Garre S.
+  title: Supporting successful data and codes sharing practices in agrogeophysics
+  journal: 17th Conference and Exhibition Engineering and Mining Geophysics 2021
+  doi: 10.3997/2214-4609.202152256
+  tags: [geophysics, open-science]
+  priority: 2
+
+- id: mary2021rootzone
+  kind: article
+  year: 2021
+  authors:
+    - Mary B.
+    - Peruzzo L.
+    - Iván V.
+    - Facca E.
+    - Manoli G.
+    - Putti M.
+    - Camporese M.
+    - Wu Y.
+    - Cassiani G.
+  title: 'Combining Models of Root-Zone Hydrology and Geoelectrical Measurements: Recent Advances and Future Prospects'
+  journal: Frontiers in Water
+  volume: '3'
+  pages: '767910'
+  doi: 10.3389/frwa.2021.767910
+  tags: [geophysics, roots, hydrology, modelling]
+  priority: 5
+
+- id: peruzzo2021impedance
+  kind: article
+  year: 2021
+  authors:
+    - Peruzzo L.
+    - Liu X.
+    - Chou C.
+    - Blancaflor E.B.
+    - Zhao H.
+    - Ma X.-F.
+    - Mary B.
+    - Iván V.
+    - Weigand M.
+    - Wu Y.
+  title: Three-channel electrical impedance spectroscopy for field-scale root phenotyping
+  journal: Plant Phenome Journal
+  volume: '4'
+  issue: '1'
+  pages: e20021
+  doi: 10.1002/ppj2.20021
+  tags: [geophysics, roots]
+  priority: 3
+
+- id: mary2020infiltration
+  kind: article
+  year: 2020
+  authors:
+    - Mary B.
+    - Peruzzo L.
+    - Boaga J.
+    - Cenni N.
+    - Schmutz M.
+    - Wu Y.
+    - S Hubbard S.
+    - Cassiani G.
+  title: 'Time-lapse monitoring of root water uptake using electrical resistivity tomography and mise-à-la-masse: A vineyard infiltration experiment'
+  journal: SOIL
+  volume: '6'
+  issue: '1'
+  pages: 95–114
+  doi: 10.5194/soil-6-95-2020
+  tags: [geophysics, roots, vineyard, hydrology]
+  priority: 4
+
+- id: peruzzo2020current
+  kind: article
+  year: 2020
+  authors:
+    - Peruzzo L.
+    - Chou C.
+    - Wu Y.
+    - Schmutz M.
+    - Mary B.
+    - Wagner F.M.
+    - Petrov P.
+    - Newman G.
+    - Blancaflor E.B.
+    - Liu X.
+    - Ma X.
+    - Hubbard S.
+  title: Imaging of plant current pathways for non-invasive root Phenotyping using a newly developed electrical current source density approach
+  journal: Plant and Soil
+  volume: '450'
+  issue: 1-2
+  pages: 567–584
+  doi: 10.1007/s11104-020-04529-w
+  tags: [geophysics, roots]
+  priority: 3
+
+- id: mary2019citrus
+  kind: article
+  year: 2019
+  authors:
+    - Mary B.
+    - Vanella D.
+    - Consoli S.
+    - Cassiani G.
+  title: Assessing the extent of citrus trees root apparatus under deficit irrigation via multi-method geo-electrical imaging
+  journal: Scientific Reports
+  volume: '9'
+  issue: '1'
+  pages: '9913'
+  doi: 10.1038/s41598-019-46107-w
+  tags: [geophysics, roots, evapotranspiration]
+  priority: 4
+
+- id: palladino2019voc
+  kind: conference
+  year: 2019
+  authors:
+    - Palladino M.
+    - Sica B.
+    - Chiavarini S.
+    - Rimauro J.
+    - Salluzzo A.
+    - Mary B.
+    - Boaga J.
+    - Cassiani G.
+    - Romano N.
+  title: 'On reducing VOCs concentration from groundwater for irrigation purposes: A detailed monitoring program to test the stripping efficiency of a sprinkler system'
+  journal: IEEE MetroAgriFor 2019
+  pages: 286–290
+  doi: 10.1109/metroagrifor.2019.8909241
+  tags: [contamination, hydrology]
+  priority: 1
+
+- id: mary2018vine
+  kind: article
+  year: 2018
+  authors:
+    - Mary B.
+    - Peruzzo L.
+    - Boaga J.
+    - Schmutz M.
+    - Wu Y.
+    - Hubbard S.S.
+    - Cassiani G.
+  title: Small-scale characterization of vine plant root water uptake via 3-D electrical resistivity tomography and mise-à-la-masse method
+  journal: Hydrology and Earth System Sciences
+  volume: '22'
+  issue: '10'
+  pages: 5427–5444
+  doi: 10.5194/hess-22-5427-2018
+  tags: [geophysics, roots, vineyard, hydrology]
+  priority: 4
+
+- id: mary2017coarse
+  kind: article
+  year: 2017
+  authors:
+    - Mary B.
+    - Abdulsamad F.
+    - Saracco G.
+    - Peyras L.
+    - Vennetier M.
+    - Mériaux P.
+    - Camerlynck C.
+  title: 'Improvement of coarse root detection using time and frequency induced polarization: from laboratory to field experiments'
+  journal: Plant and Soil
+  volume: '417'
+  issue: 1-2
+  pages: 243–259
+  doi: 10.1007/s11104-017-3255-4
+  tags: [geophysics, roots, dikes]
+  priority: 3
+
+- id: mary2016dikes
+  kind: article
+  year: 2016
+  authors:
+    - Mary B.
+    - Saracco G.
+    - Peyras L.
+    - Vennetier M.
+    - Mériaux P.
+    - Camerlynck C.
+  title: 'Mapping tree root system in dikes using induced polarization: Focus on the influence of soil water content'
+  journal: Journal of Applied Geophysics
+  volume: '135'
+  pages: 387–396
+  doi: 10.1016/j.jappgeo.2016.05.005
+  tags: [geophysics, roots, dikes]
+  priority: 2
+
+- id: mary2015ultrasonic
+  kind: conference
+  year: 2015
+  authors:
+    - Mary B.
+    - Saracco G.
+    - Peyras L.
+    - Vennetier M.
+    - Mériaux P.
+    - Baden D.
+  title: Preliminary use of ultrasonic tomography measurement to map tree roots growing in earth dikes
+  journal: Physics Procedia
+  volume: '70'
+  pages: 965–969
+  doi: 10.1016/j.phpro.2015.08.201
+  tags: [geophysics, roots, dikes]
+  priority: 1
+
+- id: vennetier2015architecture
+  kind: article
+  year: 2015
+  authors:
+    - Vennetier M.
+    - Zanetti C.
+    - Meriaux P.
+    - Mary B.
+  title: 'Tree root architecture: new insights from a comprehensive study on dikes'
+  journal: Plant and Soil
+  volume: '387'
+  issue: 1-2
+  pages: 81–101
+  doi: 10.1007/s11104-014-2272-9
+  tags: [roots, dikes]
+  priority: 2

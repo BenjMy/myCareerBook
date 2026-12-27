@@ -1,0 +1,45 @@
+# Teaching and supervision. kind: lecture or supervision.
+
+- id: salamanca-2025
+  kind: lecture
+  year: 2025
+  title: 'Lecturer: remote sensing and geophysical methods for vineyard irrigation'
+  place: Universidad de Salamanca, Spain
+  priority: 4
+
+- id: unipd-lectures
+  kind: lecture
+  start: '2017'
+  end: '2018'
+  title: 'Lecturer, MSc in Environmental Engineering: electrical prospection for agriculture (2 × 3 h)'
+  place: University of Padua, Italy
+  priority: 3
+
+- id: phd-carrera
+  kind: supervision
+  year: 2024
+  title: 'Mentoring of PhD student A. Carrera: data assimilation for soil compaction'
+  place: ICA-CSIC
+  priority: 4
+
+- id: phd-delval
+  kind: supervision
+  year: 2024
+  title: 'Mentoring of PhD student L. Delval: pyTSEB for Belgian vineyards'
+  place: ICA-CSIC
+  priority: 4
+
+- id: msc-censini
+  kind: supervision
+  start: '2016'
+  end: '2019'
+  title: Mentoring of MSc student M. Censini (borehole electrodes for micro-ERT) and two BSc students
+  place: University of Padua, Italy
+  priority: 3
+
+- id: irstea-interns
+  kind: supervision
+  year: 2013
+  title: Mentoring of three interns
+  place: IRSTEA, Aix-en-Provence, France
+  priority: 1

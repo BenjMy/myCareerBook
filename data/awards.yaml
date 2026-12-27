@@ -1,0 +1,25 @@
+# Awards and personal grants.
+
+- id: ryc
+  year: 2025
+  title: Ramón y Cajal fellowship, 2023 call
+  place: Agencia Estatal de Investigación, Spain
+  priority: 5
+
+- id: wbi
+  year: 2023
+  title: Excellence grant IN WBI
+  place: Wallonie-Bruxelles International, Belgium
+  priority: 3
+
+- id: msca-if
+  year: 2020
+  title: Marie Skłodowska-Curie Individual Fellowship (GROWING, €251,002.56)
+  place: European Commission, H2020
+  priority: 5
+
+- id: otmed
+  year: 2012
+  title: OT-Med Labex doctoral fellowship
+  place: Laboratory of Excellence OT-Med, France
+  priority: 2

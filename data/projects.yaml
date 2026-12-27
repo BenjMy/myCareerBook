@@ -1,0 +1,127 @@
+# Research projects. role is your own role in the project.
+
+- id: twistt
+  name: TWISTT
+  start: '2025'
+  end: '2028'
+  role: Co-PI
+  title: Multi-scale Earth Observation and hydrological modelling for water accounting in the Mediterranean
+  tags: [remote-sensing, evapotranspiration, hydrology, modelling]
+  priority: 5
+
+- id: grwater
+  name: GRwater
+  start: '2025'
+  end: '2027'
+  role: Co-PI
+  title: Multiscale Earth Critical Zone monitoring for post-fire forest ecosystem management
+  funder: Fundación BBVA
+  tags: [geophysics, remote-sensing, wildfire, forest, hydrology]
+  priority: 5
+
+- id: multiwater
+  name: MULTIWATER
+  start: '2025'
+  end: '2028'
+  role: Researcher
+  title: Multi-sensor water resource management and Sentinel Expansion missions end-user readiness
+  funder: European Space Agency
+  tags: [remote-sensing, evapotranspiration]
+  priority: 3
+
+- id: sat4carbon
+  name: Sat4Carbon
+  role: Researcher
+  title: Satellite monitoring of carbon fluxes in silvopastoral systems, with COMPLUTIG
+  funder: Ministry of Agriculture, Spain
+  tags: [remote-sensing, transfer]
+  priority: 2
+
+- id: wwv
+  name: WWV
+  start: '2024'
+  end: '2024'
+  role: PI
+  title: 'Wallonia Water Vineyard: data assimilation to predict vine water status'
+  funder: Wallonie-Bruxelles International
+  tags: [vineyard, modelling, evapotranspiration]
+  priority: 4
+
+- id: eo-maji
+  name: EO-MAJI
+  start: '2023'
+  end: '2024'
+  role: Researcher
+  title: 'Earth Observation for African food systems: crop production and irrigation'
+  funder: European Space Agency
+  tags: [remote-sensing, evapotranspiration]
+  priority: 2
+
+- id: eo4wue
+  name: EO4WUE
+  start: '2023'
+  end: '2024'
+  role: Researcher
+  title: Earth Observation tools for water use efficiency in Mediterranean grasslands and cereal crops
+  funder: Agencia Estatal de Investigación
+  tags: [remote-sensing, evapotranspiration]
+  priority: 3
+
+- id: watson
+  name: WATSON
+  start: '2022'
+  end: '2024'
+  role: Researcher
+  title: 'Water isotopes in the critical zone: from groundwater recharge to plant transpiration'
+  funder: COST Action
+  tags: [hydrology]
+  priority: 2
+
+- id: socorisk
+  name: SoCoRisk
+  start: '2021'
+  end: '2024'
+  role: Researcher
+  title: Soil compaction risk assessment system
+  funder: ICT-AGRI-FOOD
+  tags: [geophysics, soil]
+  priority: 2
+
+- id: roots
+  name: ROOTS
+  start: '2021'
+  role: Researcher
+  title: Rhizosphere Observations Optimizing Terrestrial Sequestration
+  funder: ARPA-E, US Department of Energy
+  tags: [geophysics, roots]
+  priority: 2
+
+- id: growing
+  name: GROWING
+  start: '2020'
+  end: '2022'
+  role: PI
+  title: Geophysical Roots Observations for Water savING
+  funder: H2020 Marie Skłodowska-Curie Actions
+  tags: [geophysics, roots, vineyard, modelling]
+  priority: 5
+
+- id: ecz-dry
+  name: ECZ-Dry
+  start: '2019'
+  end: '2021'
+  role: Researcher
+  title: New technologies to monitor the Earth Critical Zone in water-limited ecosystems
+  funder: Italy-Israel cooperation
+  tags: [geophysics, hydrology]
+  priority: 1
+
+- id: wasa
+  name: WASA
+  start: '2016'
+  end: '2019'
+  role: Co-PI (second phase)
+  title: 'Water Saving in Agriculture: technologies for limited water resources in the Mediterranean'
+  funder: ERANETMED
+  tags: [geophysics, hydrology]
+  priority: 3
