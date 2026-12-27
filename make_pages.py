@@ -138,6 +138,7 @@ def pages():
     publications, talks = load("publications"), load("talks")
     teaching, community = load("teaching"), load("community")
     projects, positions = load("projects"), load("positions")
+    current = [ref for ref in positions if ref.get("start") and not ref.get("end")]
     leading = [ref for ref in projects if ref["role"].startswith(LEADING)]
     others = [ref for ref in projects if ref not in leading]
     return {
@@ -147,8 +148,8 @@ def pages():
         "invited": bullets(kind(talks, "invited", "keynote"), talk2md),
         "awards": bullets(load("awards")),
         "education": bullets(load("education")),
-        "past_positions": bullets([p for p in positions if p.get("end")]),
-        "current_position": bullets([p for p in positions if not p.get("end")]),
+        "past_positions": bullets([ref for ref in positions if ref not in current]),
+        "current_position": bullets(current),
         "lectures": bullets(kind(teaching, "lecture")),
         "supervision": bullets(kind(teaching, "supervision")),
         "organisation": bullets(kind(community, "organisation")),
