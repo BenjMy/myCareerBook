@@ -43,6 +43,17 @@
   tags: [remote-sensing, evapotranspiration]
   priority: 3
 
+- id: dati
+  name: DATI
+  start: '2022'
+  end: '2025'
+  role: Researcher
+  title: Digital Agriculture Technologies for Irrigation efficiency
+  funder: PRIMA
+  url: https://anr.fr/Project-ANR-21-PRIM-0001
+  tags: [geophysics, vineyard, remote-sensing]
+  priority: 2
+
 - id: sat4carbon
   name: Sat4Carbon
   role: Researcher

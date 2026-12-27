@@ -1,5 +1,14 @@
 # Open-source software and datasets.
 
+- id: agrogeophysics-notebooks
+  name: Agrogeophysics notebooks
+  role: Developer
+  year: 2020
+  title: A collection of Jupyter notebooks that use agrogeophysical models
+  url: https://doi.org/10.5281/zenodo.4164937
+  tags: [geophysics, modelling, open-science]
+  priority: 3
+
 - id: pycathy
   name: pyCATHY
   role: Developer

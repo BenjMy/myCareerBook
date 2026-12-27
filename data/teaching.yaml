@@ -1,5 +1,14 @@
 # Teaching and supervision. kind: lecture or supervision.
 
+- id: uclm-2026
+  kind: lecture
+  year: 2026
+  title: 'Lecturer: AI and geospatial technologies for restoring forests after fires and extreme drought (9 h)'
+  place: Universidad de Castilla-La Mancha, Spain (online)
+  summary: Microcredencial en Inteligencia Artificial y Tecnologías Geoespaciales Aplicadas a la Restauración de Ecosistemas Forestales Afectados por Incendios y Sequías Extremas, 6 ECTS, 14 April to 14 May 2026.
+  url: https://www.uclm.es/estudios/propios/microcredencial-subvencionada-inteligencia-artificial-tecn-geoespaciales--incendios
+  priority: 4
+
 - id: salamanca-2025
   kind: lecture
   year: 2025
@@ -16,12 +25,63 @@
   place: University of Padua, Italy
   priority: 3
 
+- id: intern-ayub
+  kind: supervision
+  year: 2026
+  title: 'Supervision of intern M. Ayub (UniLaSalle): ERA5 scenarios for water accounting'
+  place: ICA-CSIC
+  priority: 2
+
+- id: bsc-martinez
+  kind: supervision
+  year: 2026
+  title: 'Supervision of A. Martinez (University of Alcalá), internship and bachelor''s thesis: the 2024 DANA floods in Valencia'
+  place: ICA-CSIC
+  priority: 3
+
+- id: bsc-carracedo
+  kind: supervision
+  year: 2026
+  title: 'Supervision of X. Carracedo, internship and bachelor''s thesis: water balance modelling (GRwater)'
+  place: ICA-CSIC
+  priority: 3
+
+- id: intern-senior
+  kind: supervision
+  year: 2026
+  title: 'Co-supervision of intern M. Senior (Institut Agro Rennes-Angers): geophysics and soil organic carbon, with M. Panettieri'
+  place: ICA-CSIC
+  priority: 2
+
+- id: phd-censini
+  kind: supervision
+  year: 2026
+  title: 'Mentoring of visiting PhD student M. Censini: catchment hydrology'
+  place: ICA-CSIC
+  priority: 3
+
 - id: fpi-spac-cradle
   kind: supervision
   year: 2026
   title: 'Predoctoral contract (FPI) awarded with SPAC-CRADLE: PhD in soil hydrogeophysics, to be co-supervised with H. Nieto'
   place: ICA-CSIC
   url: https://spac-cradle.csic.es/news/JobOffer.html
+  priority: 5
+
+- id: intern-gheorghiu
+  kind: supervision
+  year: 2025
+  title: 'Supervision of intern D. Gheorghiu Serban (UAM): design of OhmPi cases'
+  place: ICA-CSIC
+  priority: 2
+
+- id: phd-olalla
+  kind: supervision
+  start: '2025'
+  end: '2028'
+  title: 'Co-supervision of PhD student A. Olalla López: carbon accounting in agricultural and forest ecosystems with remote sensing'
+  place: University of Alcalá, Spain
+  summary: Industrial doctorate of the Comunidad de Madrid, with H. Nieto and M. García Alonso.
   priority: 5
 
 - id: phd-carrera

@@ -638,6 +638,21 @@
   tags: [geophysics, contamination]
   priority: 1
 
+- id: 2019-tree-root-system-mise-a
+  year: 2019
+  kind: conference
+  author: first
+  authors:
+    - Mary B.
+    - Rao S.
+    - Javaux M.
+    - Cassiani G.
+  title: Tree root system mise-à-la-masse (MALM) forward modelling with explicit representation of root structure
+  event: EGU General Assembly 2019, Vienna, Austria
+  url: http://hdl.handle.net/2078.1/215095
+  tags: [geophysics, roots, modelling]
+  priority: 3
+
 - id: 2018-globaqua-project-conference
   year: 2018
   kind: keynote
@@ -666,6 +681,41 @@
   tags: [geophysics, contamination]
   priority: 1
 
+- id: 2018-assessing-the-extent-of-citrus
+  year: 2018
+  kind: conference
+  author: co-author
+  lead: Consoli S.
+  authors:
+    - Consoli S.
+    - Cassiani G.
+    - Mary B.
+    - Vanella D.
+    - Galletta A.C.
+    - Barbagallo S.
+    - Cirelli G.L.
+  title: Assessing the extent of citrus trees root apparatus under deficit irrigation through geophysical imaging
+  event: AGU Fall Meeting 2018
+  tags: [geophysics, roots, evapotranspiration]
+  priority: 2
+
+- id: 2017-small-scale-characterization-of-vine
+  year: 2017
+  kind: conference
+  author: first
+  authors:
+    - Mary B.
+    - Boaga J.
+    - Peruzzo L.
+    - Schmutz M.
+    - Wu Y.
+    - Hubbard S.S.
+    - Cassiani G.
+  title: 'Small scale characterization of vine plant root zone via 3D electrical resistivity tomography and Mise-à-la-Masse method: a case study in a Bordeaux Vineyard'
+  event: EGU General Assembly 2017, Vienna, Austria
+  tags: [geophysics, roots, vineyard]
+  priority: 3
+
 - id: 2015-assessing-vulnerability-to-vegetation-growth
   year: 2015
   kind: invited
@@ -674,3 +724,54 @@
   event: UMR METIS, UPMC, Paris, France
   tags: [geophysics, dikes]
   priority: 1
+
+- id: 2014-preliminary-use-of-induced-polarization
+  year: 2014
+  kind: conference
+  author: first
+  authors:
+    - Mary B.
+    - Saracco G.
+    - Peyras L.
+    - Mériaux P.
+    - Vennetier M.
+  title: Preliminary use of induced polarization measurement to study tree roots growing in earth dikes
+  event: 3rd International Workshop on Induced Polarization, Oléron, France
+  url: https://hal.inrae.fr/hal-02600804
+  tags: [geophysics, roots, dikes]
+  priority: 2
+
+- id: 2013-vers-le-developpement-de-methodes
+  year: 2013
+  kind: conference
+  author: first
+  authors:
+    - Mary B.
+    - Saracco G.
+    - Peyras L.
+    - Mériaux P.
+    - Vennetier M.
+    - Zanetti C.
+  title: Vers le développement de méthodes géophysiques pour la détection de racines ligneuses dans les ouvrages hydrauliques en remblai
+  event: 31es Rencontres de l'AUGC, Cachan, France
+  url: https://hal.science/hal-00863747
+  tags: [geophysics, roots, dikes]
+  priority: 2
+
+- id: 2013-detection-electrique-de-racines-vivantes
+  year: 2013
+  kind: conference
+  author: co-author
+  lead: Zanetti C.
+  authors:
+    - Zanetti C.
+    - Renault I.
+    - Vennetier M.
+    - Mériaux P.
+    - Palma Lopes S.
+    - Mary B.
+  title: 'Détection électrique de racines vivantes : modélisation et expérimentation sur le terrain'
+  event: Digues maritimes et fluviales de protection contre les submersions, Aix-en-Provence, France
+  url: https://hal.science/hal-00939098
+  tags: [geophysics, roots, dikes]
+  priority: 2

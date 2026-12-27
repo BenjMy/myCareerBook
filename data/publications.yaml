@@ -32,6 +32,7 @@
   issue: '1'
   pages: ggag038
   doi: 10.1093/gji/ggag038
+  data_url: http://hdl.handle.net/10261/429545
   tags: [geophysics, soil, hydrology]
   priority: 4
 
@@ -104,6 +105,7 @@
   issue: '1'
   pages: 65–85
   doi: 10.1007/s00271-024-00931-9
+  data_url: https://doi.org/10.20350/digitalcsic/16235
   tags: [evapotranspiration, remote-sensing, vineyard]
   priority: 4
 
@@ -602,6 +604,7 @@
   issue: '10'
   pages: 5427–5444
   doi: 10.5194/hess-22-5427-2018
+  data_url: https://doi.org/10.5281/zenodo.1464824
   tags: [geophysics, roots, vineyard, hydrology]
   priority: 4
 

@@ -90,6 +90,15 @@
   url: https://iahs.info/Initiatives/Scientific-Decades/helping-working-groups/irrigation-quantification--management--its-effect-on-water-cycle/
   priority: 2
 
+- id: eo4wue-day
+  kind: outreach
+  year: 2025
+  title: Participant, EO4WUE outreach day for public administrations, Madrid
+  summary: 5 February 2025, CCHS-CSIC.
+  url: https://www.cchs.csic.es/sites/default/files/Agenda_jornada_EO4WUE_usuarios.pdf
+  tags: [remote-sensing]
+  priority: 2
+
 - id: semana-2024
   kind: outreach
   year: 2024
