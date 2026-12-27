@@ -1,0 +1,63 @@
+# Research positions. Dates are YYYY-MM or YYYY-MM-DD; leave end out while a position is current.
+
+- id: csic-ryc
+  start: 2025-01
+  title: Ramón y Cajal researcher (tenure track)
+  place: Institute of Agricultural Sciences, ICA-CSIC, Madrid, Spain
+  summary: Coupling below-ground geophysics with remote sensing to improve water management in semi-arid regions.
+  tags: [geophysics, remote-sensing, evapotranspiration]
+  priority: 5
+
+- id: csic-postdoc
+  start: '2023'
+  end: '2024'
+  title: Postdoctoral researcher
+  place: ICA-CSIC, Madrid, Spain
+  summary: Root-zone soil moisture and electrical conductivity to improve evapotranspiration estimates.
+  tags: [geophysics, remote-sensing, evapotranspiration]
+  priority: 4
+
+- id: uclouvain
+  start: '2024-06-01'
+  end: '2024-09-01'
+  title: Visiting researcher (WBI excellence grant)
+  place: UCLouvain, Louvain-la-Neuve, Belgium
+  summary: Monitoring and simulation of vineyard water status by data assimilation.
+  tags: [vineyard, modelling]
+  priority: 3
+
+- id: msca
+  start: 2020-01
+  end: 2022-12
+  title: Marie Skłodowska-Curie fellow
+  place: University of Padua, Italy, and Lawrence Berkeley National Laboratory, USA
+  summary: 'Project GROWING: geophysical observation of roots for water saving.'
+  tags: [geophysics, roots, vineyard]
+  priority: 5
+
+- id: lbnl
+  start: '2021-12-01'
+  end: '2022-05-01'
+  title: Visiting researcher
+  place: Lawrence Berkeley National Laboratory, USA
+  summary: Data assimilation and long-term monitoring of soil-plant interactions.
+  tags: [geophysics, modelling, roots]
+  priority: 3
+
+- id: unipd-postdoc
+  start: '2017'
+  end: '2020'
+  title: Postdoctoral researcher
+  place: Department of Geosciences, University of Padua, Italy
+  summary: Geoelectrical imaging of root water uptake (WASA and ECZ-Dry projects).
+  tags: [geophysics, roots]
+  priority: 4
+
+- id: irstea
+  start: '2015'
+  end: '2016'
+  title: Research engineer
+  place: IRSTEA (now INRAE), Aix-en-Provence, France
+  summary: Transfer of PhD results on root detection in dikes.
+  tags: [dikes, roots]
+  priority: 2

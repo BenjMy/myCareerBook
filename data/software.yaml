@@ -1,0 +1,50 @@
+# Open-source software and datasets.
+
+- id: pycathy
+  name: pyCATHY
+  role: Developer
+  title: Python wrapper to couple hydrological modelling with geophysical data
+  url: https://github.com/BenjMy/pycathy_wrapper
+  tags: [modelling, hydrology, open-science]
+  priority: 5
+
+- id: pytseb
+  name: pyTSEB
+  role: Contributor
+  title: Two-source energy balance models of evapotranspiration
+  url: https://github.com/hectornieto/pyTSEB
+  tags: [evapotranspiration, remote-sensing, open-science]
+  priority: 4
+
+- id: cags
+  name: CAGS
+  role: Contributor
+  title: Catalog of Agrogeophysical Studies, an open database of surveys
+  url: https://github.com/agrogeophy/catalog
+  tags: [geophysics, open-science]
+  priority: 4
+
+- id: pydexp
+  name: pyDEXP
+  role: Developer
+  title: Processing of potential field data with the dEXP theory
+  url: https://github.com/BenjMy/dEXP_imaging
+  tags: [geophysics, open-science]
+  priority: 3
+
+- id: icsd
+  name: iCSD
+  role: Developer
+  title: Inversion of current source density, applied to plant root imaging
+  url: https://github.com/BenjMy/icsd_dev
+  tags: [geophysics, roots, open-science]
+  priority: 3
+
+- id: restauracion-2026
+  name: Teledetección aplicada a la restauración de espacios naturales
+  role: Co-author
+  year: 2026
+  title: Course material on Zenodo, with H. Nieto and M. Burguet
+  url: https://doi.org/10.5281/zenodo.20340366
+  tags: [remote-sensing, wildfire, open-science]
+  priority: 2

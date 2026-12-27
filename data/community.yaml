@@ -1,0 +1,89 @@
+# Service to the community, editorial work and outreach. kind: organisation, editorial, review, network or outreach.
+
+- id: egu26
+  kind: organisation
+  year: 2026
+  title: 'Session convener, EGU 2026: Exploring soil physics and geophysics across scales'
+  priority: 5
+
+- id: agrogeo26
+  kind: organisation
+  year: 2026
+  title: Technical committee, 4th Agrogeophysics seminar, Lisbon
+  priority: 4
+
+- id: jornadas-ica-2024
+  kind: organisation
+  year: 2024
+  title: Organising committee, Jornadas ICA 2024, Madrid
+  priority: 2
+
+- id: cathy-days
+  kind: organisation
+  year: 2023
+  title: Organising committee, CATHY days 2023, San Vito di Cadore
+  priority: 3
+
+- id: agrogeo22
+  kind: organisation
+  year: 2022
+  title: Organising committee, 2nd Agrogeophysics seminar, Brussels
+  priority: 3
+
+- id: eage-2021
+  kind: organisation
+  year: 2021
+  title: Technical committee and session convener, EAGE Geophysics in Environmental Studies 2021
+  priority: 2
+
+- id: gembloux-2020
+  kind: organisation
+  year: 2020
+  title: 'Organising committee, seminar Geophysics & Agriculture: the perfect match?, Gembloux'
+  priority: 2
+
+- id: vzj-editor
+  kind: editorial
+  year: 2021
+  title: Invited editor, Vadose Zone Journal special section on agrogeophysics
+  priority: 5
+
+- id: reviewer
+  kind: review
+  title: Reviewer for Vadose Zone Journal, Plant and Soil, CATENA, Irrigation Science, JOSS and others
+  priority: 4
+
+- id: project-reviewer
+  kind: review
+  title: Project reviewer for BARD (US-5528-22) and the ABC/J Geoverbund research award
+  priority: 3
+
+- id: agrogeophy
+  kind: network
+  title: Member of Agrogeophy, promoting FAIR practices in agrogeophysics
+  tags: [open-science]
+  priority: 3
+
+- id: iahs-irrigation
+  kind: network
+  title: Member of the IAHS working group on irrigation quantification and management
+  priority: 2
+
+- id: semana-2024
+  kind: outreach
+  year: 2024
+  title: 'Semana de la Ciencia: drones and technology for sustainable agriculture, CSIC (2023 and 2024)'
+  priority: 3
+
+- id: cgenial
+  kind: outreach
+  year: 2023
+  title: School project with the CGénial foundation, Collège G. Braque, Reims
+  priority: 2
+
+- id: fete-science
+  kind: outreach
+  start: '2013'
+  end: '2015'
+  title: 'Fête de la science: classes on seismic risk, dikes and groundwater, IRSTEA'
+  priority: 1
