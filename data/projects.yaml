@@ -4,7 +4,7 @@
   name: SPAC-CRADLE
   start: '2026'
   end: '2029'
-  role: PI
+  role: PI (coordinator)
   title: Cascading energy, carbon and water through the soil-plant-atmosphere continuum using integrated observations and modelling
   funder: Agencia Estatal de Investigación, Generación de Conocimiento 2025
   url: https://spac-cradle.csic.es/
@@ -50,6 +50,8 @@
 
 - id: wwv
   name: WWV
+  start: '2023'
+  end: '2023'
   role: PI
   title: 'Wallonia Water Vineyard: data assimilation to predict vine water status'
   funder: Wallonie-Bruxelles International
