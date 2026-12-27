@@ -4,7 +4,7 @@
   name: TWISTT
   start: '2025'
   end: '2028'
-  role: Co-PI
+  role: PI
   title: Multi-scale Earth Observation and hydrological modelling for water accounting in the Mediterranean
   tags: [remote-sensing, evapotranspiration, hydrology, modelling]
   priority: 5
@@ -39,8 +39,6 @@
 
 - id: wwv
   name: WWV
-  start: '2024'
-  end: '2024'
   role: PI
   title: 'Wallonia Water Vineyard: data assimilation to predict vine water status'
   funder: Wallonie-Bruxelles International
