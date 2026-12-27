@@ -16,6 +16,14 @@
   place: University of Padua, Italy
   priority: 3
 
+- id: fpi-spac-cradle
+  kind: supervision
+  year: 2026
+  title: 'Predoctoral contract (FPI) awarded with SPAC-CRADLE: PhD in soil hydrogeophysics, to be co-supervised with H. Nieto'
+  place: ICA-CSIC
+  url: https://spac-cradle.csic.es/news/JobOffer.html
+  priority: 5
+
 - id: phd-carrera
   kind: supervision
   year: 2024

@@ -9,6 +9,7 @@
   priority: 5
 
 - id: wbi
+  year: 2023
   title: Excellence grant IN WBI
   place: Wallonie-Bruxelles International, Belgium
   summary: Monitoring, correlating and simulating the water status of a vineyard in Wallonia, hosted by UCLouvain.
