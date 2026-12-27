@@ -75,7 +75,7 @@ GRwater collaborates with partners to manage fire-affected field sites, facilita
 :align: center
 ```
 (project-wwv)=
-## WWV (🗓️ 2024-2024)
+## WWV
 
 WWV: Wallonia Water Vineyard
 

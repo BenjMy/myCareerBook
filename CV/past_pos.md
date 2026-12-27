@@ -5,7 +5,7 @@
 ```{include} generated/past_positions.md
 ```
 
-##  Université Catholique de Louvain-La-Neuve (🗓️ 01/06/2024-01/09/2024)
+##  Université Catholique de Louvain-La-Neuve
 ### Visiting researcher
 
 - **PIs**: Benjamin Mary
