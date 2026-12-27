@@ -16,7 +16,9 @@
   start: '2025'
   end: '2028'
   role: PI
-  title: Multi-scale Earth Observation and hydrological modelling for water accounting in the Mediterranean
+  title: Bridging soil-plant-atmosphere dynamics with advanced Earth Observation to address water accounting in the Mediterranean
+  funder: PRIMA
+  url: https://twistt.org/
   tags: [remote-sensing, evapotranspiration, hydrology, modelling]
   priority: 5
 
@@ -27,6 +29,7 @@
   role: Co-PI
   title: Multiscale Earth Critical Zone monitoring for post-fire forest ecosystem management
   funder: Fundación BBVA
+  url: https://grwater.ica.csic.es/
   tags: [geophysics, remote-sensing, wildfire, forest, hydrology]
   priority: 5
 
