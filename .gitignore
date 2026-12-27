@@ -1,4 +1,4 @@
-Makefile 
+Makefile
 
 # MyST build outputs
 _build
@@ -29,3 +29,6 @@ _build
 
 # MyST build outputs
 _build
+
+# Lists written by make_pages.py
+CV/generated/

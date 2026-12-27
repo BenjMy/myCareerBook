@@ -1,12 +1,21 @@
 # Talks and conference contributions. kind: keynote, invited or conference.
 # author: first or co-author. lead: first author when it is not you.
+# authors: full author list, shown on the webpage only.
 
 - id: 2025-modeling-and-geophysical-monitoring-to
   year: 2025
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Burchard-Levine V.
+    - Herrezuelo M.Á.
+    - Nieto H.
+    - Lucas-Borja M.E.
+    - García M.
   title: Modeling and geophysical monitoring to uncover surface and subsurface water flows in post-fire management
   event: EGU General Assembly 2025, Vienna, Austria
+  url: https://doi.org/10.5194/egusphere-egu25-3785
   tags: [geophysics, wildfire, hydrology]
   priority: 4
 
@@ -15,6 +24,13 @@
   kind: conference
   author: co-author
   lead: Peña J.M.
+  authors:
+    - Peña J.M.
+    - Dorado J.
+    - de Castro A.I.
+    - Mary B.
+    - Fernández-Quintanilla C.
+    - Ortega R.A.
   title: 'Exploring gamma radiation technology for detailed mapping: a case study in Spain'
   event: 15th European Conference on Precision Agriculture, Barcelona, Spain
   tags: [soil]
@@ -25,6 +41,17 @@
   kind: conference
   author: co-author
   lead: Burguet M.
+  authors:
+    - Burguet M.
+    - Nieto H.
+    - Lucas-Borja M.E.
+    - Plaza-Álvarez P.A.
+    - Peña J.M.
+    - Mesías G.A.
+    - Campos D.
+    - Burchard-Levine V.
+    - Herrezuelo M.
+    - Mary B.
   title: 'GRwater: multiscale Earth Critical Zone monitoring for post-fire forest ecosystem management'
   event: 3rd OZCAR-TERENO International Conference
   tags: [wildfire, hydrology]
@@ -35,6 +62,13 @@
   kind: conference
   author: co-author
   lead: Nieto H.
+  authors:
+    - Nieto H.
+    - Mary B.
+    - Burguet M.
+    - Burchard-Levine V.
+    - Herrezuelo M.
+    - Kustas W.P.
   title: 'From plant to landscape: using proximal and remote sensing observations to model water and energy fluxes in complex semi-arid ecosystems'
   event: 3rd OZCAR-TERENO International Conference
   tags: [remote-sensing, evapotranspiration]
@@ -45,8 +79,20 @@
   kind: conference
   author: co-author
   lead: Burchard-Levine V.
+  authors:
+    - Burchard-Levine V.
+    - Nieto H.
+    - Pacheco-Labrador J.
+    - González-Cascón R.
+    - Riaño D.
+    - Mary B.
+    - Raya-Sereno M.D.
+    - Herrezuelo M.
+    - Carrara A.
+    - Martín M.P.
   title: Exploring the relationship between functional diversity and water use efficiency in a semi-arid grassland using a multi-scale approach
   event: BioSpace 2025
+  url: https://biospace25.esa.int/agenda/
   tags: [remote-sensing, evapotranspiration]
   priority: 1
 
@@ -65,6 +111,12 @@
   kind: conference
   author: co-author
   lead: Nieto H.
+  authors:
+    - Nieto H.
+    - Burchard V.
+    - Mary B.
+    - Herrezuelo M.
+    - Guzinski R.
   title: 'Evaluating Water and Energy Fluxes Using ECOSTRESS LST Imagery: Validation Against the ICOS’ Warm Winter 2020 Database'
   event: Living Planet Symposium 2025
   tags: [remote-sensing, evapotranspiration]
@@ -75,6 +127,14 @@
   kind: conference
   author: co-author
   lead: Burchard-Levine V.
+  authors:
+    - Burchard-Levine V.
+    - Nieto H.
+    - Martín M.P.
+    - Mary B.
+    - Raya-Sereno M.D.
+    - Herrezuelo M.
+    - Carrara A.
   title: Implementing the three-source energy balance model with Copernicus-based inputs for improved evapotranspiration modeling over savanna ecosystems
   event: Living Planet Symposium 2025
   tags: [remote-sensing, evapotranspiration]
@@ -85,6 +145,12 @@
   kind: conference
   author: co-author
   lead: Guzinski R.
+  authors:
+    - Guzinski R.
+    - Nieto H.
+    - Mary B.
+    - Kittel C.
+    - Munk M.
   title: Mapping of irrigation practices with current and future Sentinel satellites
   event: Living Planet Symposium 2025
   tags: [remote-sensing]
@@ -105,8 +171,18 @@
   kind: conference
   author: co-author
   lead: Peruzzo L.
+  authors:
+    - Peruzzo L.
+    - Werban U.
+    - Pohle M.
+    - Pavoni M.
+    - Mary B.
+    - Cassiani G.
+    - Consoli S.
+    - Vanella D.
   title: High-resolution near-surface electromagnetic mapping for the hydrological modeling of an orange orchard
   event: EGU General Assembly 2025, Vienna, Austria
+  url: https://doi.org/10.5194/egusphere-2025-2117
   tags: [geophysics, hydrology]
   priority: 1
 
@@ -116,6 +192,7 @@
   author: first
   title: 'From roots to landscape: integrating bio-geophysics with remote sensing to better understand vegetation water stress in agro-ecosystems'
   event: Department of Geosciences, University of Padua, Italy
+  url: https://www.geoscienze.unipd.it/en/seminar-roots-landscape-integrating-bio-geophysics-remote-sensing-better-understand-vegetation-water
   tags: [geophysics, roots, remote-sensing]
   priority: 5
 
@@ -125,6 +202,8 @@
   author: first
   title: Monitoring and modelling root-zone processes with geoelectrical methods
   event: 'Agriculture and geophysics: Illuminating the subsurface!, ETH Zürich, Switzerland'
+  url: https://agrogeophy.github.io/agrogeo24/index.html
+  recording_url: https://www.youtube.com/watch?v=zgsLcmLXHHs&list=PLW-AtRcuRh3qI6BjWOTZWqfdjtz9tFoQb&index=7&t=320s
   tags: [geophysics, roots, modelling]
   priority: 5
 
@@ -135,6 +214,7 @@
   lead: Soszynska A.
   title: Earth Observation system to Manage Africa’s food systems by Joint-knowledge of crop production and Irrigation digitization
   event: EO4AGRI 2024, ESA-ESRIN
+  url: https://eo4agri2024.esa.int/
   tags: [remote-sensing]
   priority: 1
 
@@ -143,6 +223,11 @@
   kind: conference
   author: co-author
   lead: Herrezuelo M.Á.
+  authors:
+    - Herrezuelo M.Á.
+    - Burchard-Levine V.F.
+    - Mary B.
+    - Nieto H.
   title: Harvest estimation in barley and wheat plots using Sentinel-2 Imagery
   event: ESA, Rome 2024
   tags: [remote-sensing]
@@ -153,6 +238,12 @@
   kind: conference
   author: co-author
   lead: Cassiani G.
+  authors:
+    - Cassiani G.
+    - Peruzzo L.
+    - Censini M.
+    - Mary B.
+    - Iván V.
   title: Non-invasive monitoring of plant root activities in the framework of the Earth’s Critical Zone and soil-plant-atmosphere interactions
   event: EGU General Assembly 2024, Vienna, Austria
   tags: [geophysics, roots]
@@ -163,6 +254,17 @@
   kind: conference
   author: co-author
   lead: Peruzzo L.
+  authors:
+    - Peruzzo L.
+    - Mary B.
+    - Burchard-Levine V.
+    - Guerra J.
+    - Herrezuelo M.Á.
+    - Lovera R.
+    - Casas A.
+    - Cassiani G.
+    - Nieto H.
+    - Peña J.M.
   title: 'Identification of long-term irrigation effect on plant water use from geophysical and proximal sensing observations: example of a vineyard'
   event: EGU General Assembly 2024, Vienna, Austria
   tags: [geophysics, vineyard]
@@ -173,6 +275,11 @@
   kind: conference
   author: co-author
   lead: Herrezuelo M.Á.
+  authors:
+    - Herrezuelo M.Á.
+    - Burchard-Levine V.F.
+    - Mary B.
+    - Nieto H.
   title: Estimación de la cosecha en parcelas de cebada y trigo mediante teledetección
   event: Jornadas ICA 2024, Madrid, Spain
   tags: [remote-sensing]
@@ -183,6 +290,11 @@
   kind: conference
   author: co-author
   lead: Nieto H.
+  authors:
+    - Nieto H.
+    - Mary B.
+    - Herrezuelo M.Á.
+    - Burchard-Levine V.F.
   title: Un esquema en Código Abierto para el seguimiento de la evapotranspiración real con datos Copernicus
   event: AET 2024, Cádiz, Spain
   tags: [remote-sensing, evapotranspiration, open-science]
@@ -193,6 +305,11 @@
   kind: conference
   author: co-author
   lead: Herrezuelo M.Á.
+  authors:
+    - Herrezuelo M.Á.
+    - Burchard-Levine V.F.
+    - Mary B.
+    - Nieto H.
   title: Estimación del rendimiento en parcelas de cebada y trigo mediante imágenes de Sentinel-2
   event: AET 2024, Cádiz, Spain
   tags: [remote-sensing]
@@ -203,6 +320,17 @@
   kind: conference
   author: co-author
   lead: Burchard-Levine V.
+  authors:
+    - Burchard-Levine V.
+    - Nieto H.
+    - Martín M.P.
+    - Gonzalez-Cascon R.
+    - Mary B.
+    - Raya-Sereno M.D.
+    - Riaño D.
+    - Herrezuelo M.
+    - Pfitzer D.
+    - Carrara A.
   title: Evaluación de un modelo de balance energético de tres fuentes para estimar los flujos de agua y energía en ecosistemas de dehesa mediante imágenes de satélite Copernicus
   event: AET 2024, Cádiz, Spain
   tags: [remote-sensing, evapotranspiration]
@@ -213,6 +341,12 @@
   kind: conference
   author: co-author
   lead: Carrera A.
+  authors:
+    - Carrera A.
+    - Peruzzo L.
+    - Mary B.
+    - Cassiani G.
+    - Morari F.
   title: Monitoring soil compaction during a controlled irrigation experiment using multiple hydrogeophysical data
   event: 'Agriculture and geophysics: Illuminating the subsurface!, ETH Zürich, Switzerland'
   tags: [geophysics, soil]
@@ -222,6 +356,11 @@
   year: 2024
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Herrezuelo M.
+    - Burchard-Levine V.
+    - Nieto H.
   title: 'Multi-scales evapotranspiration for blue and green water footprint delineation and accounting: a synthetic study'
   event: EO4Africa Conference 2024, ESA-ESRIN
   tags: [evapotranspiration, remote-sensing]
@@ -231,6 +370,14 @@
   year: 2024
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Delval L.
+    - Bates J.S.
+    - Herrezuelo M.Á.
+    - Burchard-Levine V.F.
+    - Nieto H.
+    - Javaux M.
   title: 'Exploring water dynamics in a vineyard: a case study utilizing UAV thermal imaging for ET-metrics'
   event: AET 2024, Cádiz, Spain
   tags: [evapotranspiration, remote-sensing, vineyard]
@@ -241,6 +388,14 @@
   kind: conference
   author: co-author
   lead: Loiseau B.
+  authors:
+    - Loiseau B.
+    - Carrière S.D.
+    - Jougnot D.
+    - Singha K.
+    - Mary B.
+    - Delpierre N.
+    - Martin-StPaul N.K.
   title: From characterizing water content to dynamics of forest ecosystems, geophysics has a lot to offer!
   event: AGU 2023
   tags: [geophysics, forest]
@@ -251,6 +406,14 @@
   kind: conference
   author: co-author
   lead: Loiseau B.
+  authors:
+    - Loiseau B.
+    - Carrière S.D.
+    - Jougnot D.
+    - Singha K.
+    - Mary B.
+    - Delpierre N.
+    - et al.
   title: Utilisation de la géophysique de proche-surface pour étudier les écosystèmes forestiers
   event: 13e Colloque GEOFCAN, Strasbourg, France
   tags: [geophysics, forest]
@@ -261,6 +424,13 @@
   kind: conference
   author: co-author
   lead: Carrera A.
+  authors:
+    - Carrera A.
+    - Longo M.
+    - Piccoli I.
+    - Mary B.
+    - Cassiani G.
+    - Morari F.
   title: On the use of ERT and EMI for the assessment of hydrological impacts of different agricultural practices
   event: 41st National Conference of the GNGTS, Bologna, Italy
   tags: [geophysics, soil]
@@ -280,8 +450,20 @@
   year: 2023
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Kaffas K.
+    - Censini M.
+    - Manca di Villahermosa F.S.
+    - Dani A.
+    - Verdone M.
+    - Preti F.
+    - Trucchi P.
+    - Penna D.
+    - Cassiani G.
   title: Improved extraction of hydrologic information from geophysical data during an artificial hillslope infiltration
   event: GC8-Hydro, Naples, Italy
+  url: https://doi.org/10.5194/egusphere-gc8-hydro-56
   tags: [geophysics, hydrology]
   priority: 3
 
@@ -300,6 +482,8 @@
   author: first
   title: 'The geophysical toolbox applied to the root zone: Methods, Implications and Outlook'
   event: CEIGRAM, UPM, Madrid, Spain
+  url: https://ceigram.upm.es/seminario/seminario-ceigram-geophysical-roots-observation-for-water-saving/
+  slides_url: https://figshare.com/articles/presentation/The_geophysical_toolbox_applied_to_the_root_zone/21594255
   tags: [geophysics, roots]
   priority: 4
 
@@ -309,6 +493,7 @@
   author: first
   title: An Open Catalogue to promote and guide agrogeophysics
   event: Biogeophysics for Climate Resilient Viticulture, online
+  url: https://sites.google.com/lbl.gov/biogeophysics-viticulture/home?authuser=0
   tags: [open-science, geophysics]
   priority: 2
 
@@ -317,8 +502,15 @@
   kind: conference
   author: co-author
   lead: Iván V.
+  authors:
+    - Iván V.
+    - Mary B.
+    - Schwartz N.
+    - Ghinassi M.
+    - Cassiani G.
   title: 'Spectral Induced Polarization: Laboratory measurements on artificial soils with varying water saturation, salinity and clay content'
   event: EGU General Assembly 2022, Vienna, Austria
+  url: https://doi.org/10.5194/egusphere-egu22-5638
   tags: [geophysics, soil]
   priority: 1
 
@@ -326,8 +518,18 @@
   year: 2022
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Botto A.
+    - Iván V.
+    - Peruzzo L.
+    - Chou C.
+    - Wu Y.
+    - Cassiani G.
+    - Camporese M.
   title: Assimilation of ERT data to improve Feddes parameters in a hydrological model during a root water uptake experiment
   event: EGU General Assembly 2022, Vienna, Austria
+  url: https://doi.org/10.5194/egusphere-egu22-6648
   tags: [geophysics, modelling, roots]
   priority: 3
 
@@ -345,8 +547,15 @@
   kind: conference
   author: co-author
   lead: Iván V.
+  authors:
+    - Iván V.
+    - Mary B.
+    - Blanchy G.
+    - Weigand M.
+    - Garré S.
   title: Supporting successful data and codes sharing practices in agrogeophysics
   event: EGU General Assembly 2021, online
+  url: https://doi.org/10.5194/egusphere-egu21-12526
   tags: [open-science, geophysics]
   priority: 1
 
@@ -354,8 +563,13 @@
   year: 2021
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Iván V.
+    - Cassiani G.
   title: Root system monitoring using a mise-à-la-masse (MALM) extension to time-domain IP
   event: EGU General Assembly 2021, online
+  url: https://doi.org/10.5194/egusphere-egu21-2839
   tags: [geophysics, roots]
   priority: 2
 
@@ -365,6 +579,7 @@
   author: first
   title: The GROWING project
   event: 'Geophysics & Agriculture: the perfect match?, Gembloux, Belgium'
+  url: http://www.soilbelgium.be/?p=3596
   tags: [geophysics, roots]
   priority: 2
 
@@ -373,6 +588,14 @@
   kind: conference
   author: co-author
   lead: Boaga J.
+  authors:
+    - Boaga J.
+    - Mary B.
+    - Peruzzo L.
+    - Schmutz M.
+    - Wu Y.
+    - Hubbard S.S.
+    - Cassiani G.
   title: 3D electrical resistivity tomography and Mise-à-la-Masse method as tools for the characterization of vine roots
   event: AGU Fall Meeting
   tags: [geophysics, roots, vineyard]
@@ -382,8 +605,21 @@
   year: 2019
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Meggio F.
+    - Blanchy G.
+    - Cainelli N.
+    - Peruzzo L.
+    - Boaga J.
+    - Wu Y.
+    - Hubbard S.
+    - Ruperti B.
+    - Binley A.
+    - Cassiani G.
   title: Highlighting Grapevine Root Activity During a Partial Root Zone Drying in Rhizotron Using Geo-electrical Methods
   event: AGU Fall Meeting
+  url: https://agu.confex.com/agu/fm19/meetingapp.cgi/Paper/585475
   tags: [geophysics, roots, vineyard]
   priority: 2
 
@@ -391,8 +627,14 @@
   year: 2019
   kind: conference
   author: first
+  authors:
+    - Mary B.
+    - Boaga J.
+    - Cassiani G.
+    - Deiana R.
   title: Non-invasive investigation below an exhausted landfill located in karstic area
   event: 38th National Conference of the GNGTS, Rome, Italy
+  url: http://www3.inogs.it/gngts/files/2019/GNGTS_3.2.pdf
   tags: [geophysics, contamination]
   priority: 1
 
@@ -420,6 +662,7 @@
   author: first
   title: Geological settings characterization of a contaminated area in an urban context
   event: 37th National Conference of the GNGTS, Bologna, Italy
+  url: https://doi.org/10.6084/m9.figshare.19111823
   tags: [geophysics, contamination]
   priority: 1
 

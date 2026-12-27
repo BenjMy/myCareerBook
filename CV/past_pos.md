@@ -1,12 +1,8 @@
 #  Past positions
 
-_Last edited, November 8th, 2023_
+## Overview
 
-```{figure} /img/BerkeleyLablogo.png
----
-figclass: margin
-width: 150px
----
+```{include} generated/past_positions.md
 ```
 
 ##  Université Catholique de Louvain-La-Neuve (🗓️ 01/06/2024-01/09/2024)
@@ -14,8 +10,23 @@ width: 150px
 
 - **PIs**: Benjamin Mary
 - **Role**: Researcher 
-- **Projects**: WWV
+- **Projects**: [WWV](#project-wwv)
 ---
+
+##  Marie Skłodowska-Curie fellowship (🗓️ 01/2020-12/2022)
+### UNIPD and Lawrence Berkeley National Laboratory
+
+- **PIs**: Benjamin Mary
+- **Role**: Marie Skłodowska-Curie fellow
+- **Projects**: [GROWING](#project-growing)
+---
+
+```{figure} /img/BerkeleyLablogo.png
+---
+figclass: margin
+width: 150px
+---
+```
 
 ##  Lawrence Berkeley National Laboratory (🗓️ 01/12/2021-01/05/2022)
 ### Visiting researcher
@@ -25,11 +36,11 @@ width: 150px
 - **Projects**: ROOTS
 ---
 
-I am affiliated to Earth & Environmental Sciences Area at Lawrence Berkeley National Laboratory (LBL), where my research focuses on the application of geophysical methods to energy and environment related topics, including:
+I was affiliated to the Earth & Environmental Sciences Area at Lawrence Berkeley National Laboratory (LBL), where my research focused on the application of geophysical methods to energy and environment related topics, including:
 - hydro-and bio-geophysical modelling of subsurface hydrological processes;
 - the development of novel imaging approaches for plant root and root-soil interactions.
 
-During my stay at LBL in the I have been working on Data Assimilation and processing of long term soil plant interaction monitoring.
+During my stay at LBL I worked on Data Assimilation and processing of long term soil plant interaction monitoring.
 
 ```{figure} ../img/20211127_160259.jpg
 ---
@@ -46,15 +57,15 @@ Visit of Napa Valley (CA) vineyards
 
 ```
 
-```{figure} /img/BerkeleyLablogo.png
+```{figure} /img/unipd.jpg
 ---
 figclass: margin
-width: 200px
+width: 150px
 ---
 ```
 
 ##  UNIPD (🗓️ 01/12/2018-30/11/2020)
-### "Assegno di recerca" typo A 
+### Research fellow ("Assegno di ricerca", type A)
 
 - **PIs**: G. Cassiani, Università degli Studi di Padova
 - **Role**: Researcher 
@@ -86,7 +97,7 @@ width: 150px
 
 - **PIs**: L. Peyras & M. Vennetier, INRAE
 - **Role**: Contributing to report redaction & sollicited expertise. 
-- **Goal**: Transfer Phd knowledges towards peers and stakeholders
+- **Goal**: Transfer PhD knowledge towards peers and stakeholders
 ---
 
 
@@ -98,10 +109,10 @@ width: 150px
 ```
 
 ##  INRAE (former IRSTEA) & CEREGE (🗓️ 01/10/2012-30/09/2015)
-### Phd Candidate 
+### PhD candidate 
 
 - **PIs**: L. Peyras & M. Vennetier, INRAE and G. Saracco CEREGE
-- **Role**: Phd Candidate 
+- **Role**: PhD candidate 
 - **Goal**: Développement de l'imagerie des systèmes racinaires dans les ouvrages hydrauliques en remblai par tomographie électrique et acoustique
 
 

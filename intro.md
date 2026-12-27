@@ -1,8 +1,6 @@
-_Last edited: december 4th, 2021_
-
 # My career book in a nutshell
 
-Hello my name is Benjamin. I'm a Marie-Curie fellow interested in geophysics applied to agronomy. I like to develop open-source tools for open and reproducible science in agrogeophysic.
+Hello my name is Benjamin. I'm a Ramón y Cajal researcher at the Institute of Agricultural Sciences ([ICA-CSIC](https://www.ica.csic.es/)) in Madrid, interested in geophysics applied to agronomy. I like to develop open-source tools for open and reproducible science in agrogeophysics.
 
 
 ```{admonition} Why an interactive book?
@@ -21,19 +19,19 @@ I consider an important step in my early career occured after moving towards **O
 :gutter: 3
 
 :::{grid-item-card}
-**[CV](CV/cv_peerReviewedArticle)**
+**[CV](CV/cv_peerReviewedArticle.md)**
 
 Give an overview of my contributions in terms of article, teaching and public outreach engagement. 
 :::
 
 :::{grid-item-card}
-**[Open codes](Open_Codes/open_codes)**
+**[Open codes](Open_Codes/open_codes.md)**
 
 Show interactive example of the main codes I'm routinely and actively developing. 
 :::
 
 :::{grid-item-card} 
-**[Blog](Blog/list_blog)**
+**[Blog](Blog/blog2025.md)**
 
 
 Highlights moments of my research covering different topics such as field acquisition, new code development, project milestone etc...

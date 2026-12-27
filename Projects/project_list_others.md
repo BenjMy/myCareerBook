@@ -1,8 +1,4 @@
-# Others projects
-
-```{warning}
-🚧 This page is still under construction 🚧
-```
+# Other projects
 
 <!--
 ## WATSON 
@@ -14,8 +10,29 @@ PRIN project marco borga
 PRIN WATZON
 --> 
 
-_Last edited, November 8th, 2023_
+## Overview
 
+```{include} ../CV/generated/projects_others.md
+```
+
+(project-multiwater)=
+## MULTIWATER (🗓️ 2025-2028)
+
+**MULTIWATER**: MULTI-sensor WATer resource management and Sentinel Expansion missions End-user Readiness
+
+- **Role**: Contributing researcher
+
+
+(project-sat4carbon)=
+## Sat4Carbon
+
+**Sat4Carbon**: satellite monitoring of carbon fluxes in silvopastoral systems, with COMPLUTIG
+
+- **Role**: Contributing researcher
+- **Call type**: Grupo Operativo, Ministerio de Agricultura
+
+
+(project-eo-maji)=
 ## EO AFRICA EO-MAJI (🗓️ 2023-2024)
 
 [EOMAJI](https://eo4society.esa.int/projects/eo-maji/): Earth Observation system to Manage Africa’s food systems by Joint-
@@ -37,6 +54,7 @@ width: 200px
 ```
 
 
+(project-eo4wue)=
 ## EO4WUE (🗓️ 2023-2024)
 
 
@@ -57,6 +75,7 @@ width: 200px
 ```
 
 
+(project-watson)=
 ## WATSON (🗓️ 09/2022 - 09/2024)
 
 
@@ -79,10 +98,11 @@ width: 200px
 ```
 
 
+(project-roots)=
 ## ROOTS (🗓️ 2021 - Now)
 
 
-[ROOTS](): Rhizosphere Observations Optimizing Terrestrial Sequestration
+**ROOTS**: Rhizosphere Observations Optimizing Terrestrial Sequestration
 
 
 - **PIs**: E. Brodie, A. Persaud, Y. Wu
@@ -115,6 +135,7 @@ Two Berkeley Lab projects to “see” into the soil.
 
 ---
 
+(project-socorisk)=
 ## SoCoRisk (🗓️ 01/03/2021 - 28/02/2024)
 
 [SoCoRisk](https://ictagrifood.eu/node/44657): Implementation of soil compaction risk assessment system – end-user’s evaluation of potentials and barriers
@@ -132,9 +153,10 @@ width: 200px
 
 ---
 
+(project-ecz-dry)=
 ## ECZ-DRY (🗓️ 2019 - 2021)
 
-[ECZ-Dry](): New Technologies to monitor the earth critical zone in water-limited ecosystems
+**ECZ-Dry**: New Technologies to monitor the earth critical zone in water-limited ecosystems
 
 - **PIs**: G. Cassiani, Università degli Studi di Padova, Dipartimento di Geoscienze & Israeli Principal Investigator
 - **Role**: Contributing researcher to experimental activities, report redaction. 

@@ -1,34 +1,11 @@
 # Education & Technical experiences
 
-_Last edited: January 17th, 2023_
-
-<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
-
-
-<!--
-## About
-Benjamin Mary
-
-_I'm a Marie-Curie fellow working with geophysics applied to agronomy between Padua (IT) and Berkeley (USA)_ <br>
-
---> 
-
-[Email](mailto:benjamin.mary@unipd.it) / [Website](JupyterBook) / [GitHub](https://github.com/benjmy/) / [Scholar](https://scholar.google.com/citations?user=3kDP4-AAAAAJ&hl=en) / <a href="https://orcid.org/0000-0001-7199-2885"> Orcid </a> / <a href="https://www.researchgate.net/profile/Benjamin-Mary-2"> Researchgate </a>
-
+[Email](mailto:benjamin.mary@ica.csic.es) / [Website](../intro.md) / [GitHub](https://github.com/benjmy/) / [Scholar](https://scholar.google.com/citations?user=3kDP4-AAAAAJ&hl=en) / [Orcid](https://orcid.org/0000-0001-7199-2885) / [Researchgate](https://www.researchgate.net/profile/Benjamin-Mary-2)
 
 ## 🎓 Education
 
-
-**PhD candidate** Ph.D. in Applied Geophysics<br>
-	- [INRIA (former IRSTEA)](https://www.inria.fr/fr) and [CEREGE](https://www.cerege.fr/fr) - Aix en Provence, France _(01 October 2012 - 30 October 2015)_ <br>
-	- Title: Développement de l'imagerie des systèmes racinaires dans les ouvrages hydrauliques en remblai par tomographie électrique et acoustique
-	- [Open-Archive](https://www.theses.fr/2015AIXM4386)
-	
-**M.S in Applied Geophysics** at the UPMC (Paris 6), Paris, with honours<br>
-[Department: Environmental and Resources Geophysics](https://www.metis.upmc.fr/) - Paris, France _(2011 - 2012)_ <br>
-
-**B.S in Physics and Engineering** at the University Versailles Saint-Quentin<br>
-[Atmosphere, Environment and Space observations department (UMR 8190)](http://www.latmos.ipsl.fr/index.php/fr/) - Versailles, France _(2010 - 2011)_
+```{include} generated/education.md
+```
 
 
 ## 👩🏼‍💻 Technical Experience
@@ -99,7 +76,7 @@ Matteo Camporese – project name
 
 
 ```{warning}
-Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@unipd.it)
+Found a bug 🐛/ a typo ? [Email me](mailto:benjamin.mary@ica.csic.es)
 ```
 
 

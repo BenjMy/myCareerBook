@@ -160,6 +160,8 @@
   volume: '4'
   pages: '1239497'
   doi: 10.3389/fsoil.2024.1239497
+  data_url: https://gitlab.com/hkex/fdem-mc-mf
+  code_url: https://gitlab.com/hkex/fdem-mc-mf
   tags: [geophysics, soil]
   priority: 3
 
@@ -341,6 +343,8 @@
   issue: '22'
   pages: 4625–4650
   doi: 10.5194/bg-20-4625-2023
+  data_url: https://zenodo.org/records/10014924
+  code_url: https://github.com/BenjMy/rhizotron_PRD
   tags: [geophysics, roots, vineyard]
   priority: 5
 
@@ -400,6 +404,8 @@
   issue: '11'
   pages: e2022JB024747
   doi: 10.1029/2022jb024747
+  data_url: https://doi.org/10.5281/zenodo.6538070
+  code_url: https://github.com/BenjMy/dEXP_imaging/tree/master/notebooks_JGR
   tags: [geophysics, contamination, open-science]
   priority: 4
 
@@ -512,6 +518,7 @@
   issue: '1'
   pages: 95–114
   doi: 10.5194/soil-6-95-2020
+  data_url: http://researchdata.cab.unipd.it/321/
   tags: [geophysics, roots, vineyard, hydrology]
   priority: 4
 
@@ -554,6 +561,7 @@
   issue: '1'
   pages: '9913'
   doi: 10.1038/s41598-019-46107-w
+  data_url: http://researchdata.cab.unipd.it/136/
   tags: [geophysics, roots, evapotranspiration]
   priority: 4
 

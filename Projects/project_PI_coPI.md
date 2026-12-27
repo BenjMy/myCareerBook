@@ -1,27 +1,32 @@
 # Projects as PI or co-PI
-This section is intended to list the project I contributed to as a [PI or co-PI](project_list) or as a [collaborator](project_list_others).
+This section is intended to list the project I contributed to as a PI or co-PI, or as a [collaborator](project_list_others.md).
 
 ```{admonition} Look right ➡️
 :class: tip
 Use the right panel menu to navigate the projects 
 ```
+## Overview
+
+```{include} ../CV/generated/projects_leading.md
+```
+
+(project-twistt)=
 ## TWISTT (🗓️ 2025-2028)
 
 
 - **PI**: Benjamin Mary/ Hector Nieto
 - **Goal**: TWISTT aims to develop an innovative multi-scale Earth Observation (EO) and modeling system to enhance water accounting in the Mediterranean. Leveraging data from the Copernicus EO program and Sentinel Missions, the project will produce multi-scale maps to estimate soil evaporation and plant transpiration.
 - **Consortium**: Instituto de Ciencias Agrarias (ES), Politecnico Milano – Department of Civil and Environmental Engineering (IT), Chouaib Doukkali University (MO), FPN-Mohammed Premier University (MO), National Institute of Agricultural Research of Tunisia (TU)
-- **Website**: [link]()
 
 
+(project-grwater)=
 ## GRWater (🗓️ 2025-2027)
 
-[GRWater](): Multiscale earth critical zone monitoring for post-fire forest ecosystem management
+**GRWater**: Multiscale earth critical zone monitoring for post-fire forest ecosystem management
 
 - **PI**: Benjamin Mary/ Hector Nieto
 - **Goal**: To tackle the growing interest in understanding the fate of water in forest and post-fire management in the Spanish region.
 - **Consortium**: Instituto de Ciencias Agrarias (ICA-CSIC), Estacion Experimental de Zonas Aridas-CSIC (EEZA-CSIC), Universidad de Castilla-La Mancha (UCLM)
-- **Website**: [link]()
 
 
 ```{figure} ../img/concept_fig_GRwater.png
@@ -69,6 +74,7 @@ GRwater collaborates with partners to manage fire-affected field sites, facilita
 :class: bg-primary mb-1
 :align: center
 ```
+(project-wwv)=
 ## WWV (🗓️ 2024-2024)
 
 WWV: Wallonia Water Vineyard
@@ -79,6 +85,7 @@ WWV: Wallonia Water Vineyard
   - Goal 1: To fully develop and validate specific data assimilation algorithms for vineyard management.
   - Goal 2: To predict vine water status in situ by data assimilation through a hydro-geophysical model. 
 
+(project-growing)=
 ## The MSCA GROWING (🗓️ 2019-2022)
 
 
@@ -121,6 +128,7 @@ https://cordis.europa.eu/project/id/842922
 :align: center
 ```
 
+(project-wasa)=
 ## WASA (🗓️ 2016 - 2019)
 
 [WASA](https://www.era-learn.eu/network-information/networks/eranetmed/eranetmed-joint-call-on-renewable-energies-water/water-saving-in-agriculture-technological-developments-for-the-sustainable-management-of-limited-water-resources-in-the-mediterranean-area): WAter Saving in Agriculture

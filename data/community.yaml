@@ -4,53 +4,70 @@
   kind: organisation
   year: 2026
   title: 'Session convener, EGU 2026: Exploring soil physics and geophysics across scales'
+  summary: 'Full title: Exploring soil physics and geophysics across scales: from pores to ecosystems. Co-conveners: Rémi Clément and Daniela Vanella.'
+  url: https://meetingorganizer.copernicus.org/EGU26/session/57273
   priority: 5
 
 - id: agrogeo26
   kind: organisation
   year: 2026
   title: Technical committee, 4th Agrogeophysics seminar, Lisbon
+  summary: Universidade de Lisboa, 5 and 6 February 2026.
+  url: https://agrogeophy.github.io/agrogeo26/
   priority: 4
 
 - id: jornadas-ica-2024
   kind: organisation
   year: 2024
   title: Organising committee, Jornadas ICA 2024, Madrid
+  summary: 7 May 2024.
   priority: 2
 
 - id: cathy-days
   kind: organisation
   year: 2023
   title: Organising committee, CATHY days 2023, San Vito di Cadore
+  summary: 31 May and 1 June 2023.
+  url: https://cathy-org.github.io/CATHY_days_2023/
   priority: 3
 
 - id: agrogeo22
   kind: organisation
   year: 2022
   title: Organising committee, 2nd Agrogeophysics seminar, Brussels
+  summary: 11 March 2022.
+  url: https://agrogeophy.github.io/2nd_agrogeophysics_seminar/
   priority: 3
 
 - id: eage-2021
   kind: organisation
   year: 2021
   title: Technical committee and session convener, EAGE Geophysics in Environmental Studies 2021
+  summary: Session “Breaking the barriers”, Gelendzhik and online, 27 April 2021.
+  url: https://eage.eventsair.com/geophysics-for-landscape-studies-2021/
   priority: 2
 
 - id: gembloux-2020
   kind: organisation
   year: 2020
   title: 'Organising committee, seminar Geophysics & Agriculture: the perfect match?, Gembloux'
+  summary: 31 January 2020.
+  url: http://www.soilbelgium.be/?p=3596
   priority: 2
 
 - id: vzj-editor
   kind: editorial
   year: 2021
   title: Invited editor, Vadose Zone Journal special section on agrogeophysics
+  summary: 'Agrogeophysics: Geophysics To Investigate Soil–Plant–Atmosphere Interactions & Support Agricultural Management I and II.'
+  url: https://acsess.onlinelibrary.wiley.com/journal/15391663
   priority: 5
 
 - id: reviewer
   kind: review
   title: Reviewer for Vadose Zone Journal, Plant and Soil, CATENA, Irrigation Science, JOSS and others
+  summary: Also NSG, Water, Hydrogeology Journal, Plant Methods and JOSE.
+  url: https://publons.com/researcher/1516310/benjamin-mary/
   priority: 4
 
 - id: project-reviewer
@@ -61,24 +78,32 @@
 - id: agrogeophy
   kind: network
   title: Member of Agrogeophy, promoting FAIR practices in agrogeophysics
+  summary: Interrelated projects and repositories for agrogeophysicists.
+  url: https://github.com/agrogeophy
   tags: [open-science]
   priority: 3
 
 - id: iahs-irrigation
   kind: network
   title: Member of the IAHS working group on irrigation quantification and management
+  summary: Irrigation quantification and management and its effect on the water cycle, led by Chiara Corbari.
+  url: https://iahs.info/Initiatives/Scientific-Decades/helping-working-groups/irrigation-quantification--management--its-effect-on-water-cycle/
   priority: 2
 
 - id: semana-2024
   kind: outreach
   year: 2024
   title: 'Semana de la Ciencia: drones and technology for sustainable agriculture, CSIC (2023 and 2024)'
+  summary: Drones y tecnología al servicio de una agricultura sostenible, with Tec4agro.
+  url: https://www.semanadelaciencia.csic.es/actividad/drones-y-tecnologia-al-servicio-de-una-agricultura-sostenible/
   priority: 3
 
 - id: cgenial
   kind: outreach
   year: 2023
   title: School project with the CGénial foundation, Collège G. Braque, Reims
+  summary: With F. Mary and M. Devert, teachers at the school.
+  url: https://benjmy-cgenial-gbraque-cgenial-qeh603.streamlit.app/
   priority: 2
 
 - id: fete-science
