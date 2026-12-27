@@ -19,6 +19,7 @@ Use the right panel menu to navigate the projects
 - **Co-PI**: Hector Nieto, Omar García Tejera
 - **Goal**: To follow water, carbon and energy from the subsoil to the atmosphere, by linking geophysical imaging, plant measurements, remote sensing and flux observations in one model, and to turn this into tools for water management and soil health.
 - **Subprojects**: CRADLE-ROOTS (soil and roots) and CRADLE-FLUX (plant and atmosphere)
+- **PhD**: a four-year predoctoral contract (FPI) in soil hydrogeophysics was awarded with the project ([details](https://spac-cradle.csic.es/news/JobOffer.html))
 
 
 (project-twistt)=
